@@ -1,0 +1,268 @@
+{
+  "id": "org.nuvio.tamil.malayalam.home50",
+  "version": "2.0.0",
+  "name": "Tamil & Malayalam 50 Home Catalogs",
+  "description": "50 direct Tamil & Malayalam movie catalogs for the Nuvio Home screen.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt",
+    "tmdb:"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "ta_trending_now",
+      "name": "Tamil: Trending Now"
+    },
+    {
+      "type": "movie",
+      "id": "ta_latest_2026",
+      "name": "Tamil: Latest 2025-2026"
+    },
+    {
+      "type": "movie",
+      "id": "ta_top_rated_all",
+      "name": "Tamil: All-Time Top Rated"
+    },
+    {
+      "type": "movie",
+      "id": "ta_popular_all",
+      "name": "Tamil: Most Popular Ever"
+    },
+    {
+      "type": "movie",
+      "id": "ta_thrillers",
+      "name": "Tamil: Thrillers & Suspense"
+    },
+    {
+      "type": "movie",
+      "id": "ta_crime_noir",
+      "name": "Tamil: Crime & Investigation"
+    },
+    {
+      "type": "movie",
+      "id": "ta_mystery",
+      "name": "Tamil: Mystery & Whodunits"
+    },
+    {
+      "type": "movie",
+      "id": "ta_action",
+      "name": "Tamil: Action Blockbusters"
+    },
+    {
+      "type": "movie",
+      "id": "ta_drama",
+      "name": "Tamil: Acclaimed Dramas"
+    },
+    {
+      "type": "movie",
+      "id": "ta_comedy",
+      "name": "Tamil: Comedy Hits"
+    },
+    {
+      "type": "movie",
+      "id": "ta_romance",
+      "name": "Tamil: Romance & Love"
+    },
+    {
+      "type": "movie",
+      "id": "ta_horror",
+      "name": "Tamil: Horror & Supernatural"
+    },
+    {
+      "type": "movie",
+      "id": "ta_family",
+      "name": "Tamil: Family Entertainers"
+    },
+    {
+      "type": "movie",
+      "id": "ta_scifi_fantasy",
+      "name": "Tamil: Sci-Fi & Fantasy"
+    },
+    {
+      "type": "movie",
+      "id": "ta_history_period",
+      "name": "Tamil: History & Period Epics"
+    },
+    {
+      "type": "movie",
+      "id": "ta_adventure",
+      "name": "Tamil: Adventure & Survival"
+    },
+    {
+      "type": "movie",
+      "id": "ta_2020s_best",
+      "name": "Tamil: Best of 2020s"
+    },
+    {
+      "type": "movie",
+      "id": "ta_2010s_best",
+      "name": "Tamil: Best of 2010s"
+    },
+    {
+      "type": "movie",
+      "id": "ta_2000s_best",
+      "name": "Tamil: 2000s Classics"
+    },
+    {
+      "type": "movie",
+      "id": "ta_80s_90s_gold",
+      "name": "Tamil: 80s & 90s Golden Era"
+    },
+    {
+      "type": "movie",
+      "id": "ta_netflix_in",
+      "name": "Tamil: On Netflix"
+    },
+    {
+      "type": "movie",
+      "id": "ta_prime_in",
+      "name": "Tamil: On Prime Video"
+    },
+    {
+      "type": "movie",
+      "id": "ta_hotstar_in",
+      "name": "Tamil: On JioHotstar"
+    },
+    {
+      "type": "movie",
+      "id": "ta_sunnxt_in",
+      "name": "Tamil: On Sun NXT"
+    },
+    {
+      "type": "movie",
+      "id": "ta_zee5_sonyliv_aha",
+      "name": "Tamil: On ZEE5, SonyLIV & Aha"
+    },
+    {
+      "type": "movie",
+      "id": "ml_trending_now",
+      "name": "Malayalam: Trending Now"
+    },
+    {
+      "type": "movie",
+      "id": "ml_latest_2026",
+      "name": "Malayalam: Latest 2025-2026"
+    },
+    {
+      "type": "movie",
+      "id": "ml_top_rated_all",
+      "name": "Malayalam: All-Time Top Rated"
+    },
+    {
+      "type": "movie",
+      "id": "ml_popular_all",
+      "name": "Malayalam: Most Popular Ever"
+    },
+    {
+      "type": "movie",
+      "id": "ml_thrillers",
+      "name": "Malayalam: Thrillers & Suspense"
+    },
+    {
+      "type": "movie",
+      "id": "ml_crime_police",
+      "name": "Malayalam: Crime & Police"
+    },
+    {
+      "type": "movie",
+      "id": "ml_mystery",
+      "name": "Malayalam: Mystery & Whodunits"
+    },
+    {
+      "type": "movie",
+      "id": "ml_action",
+      "name": "Malayalam: Raw Action"
+    },
+    {
+      "type": "movie",
+      "id": "ml_drama",
+      "name": "Malayalam: Acclaimed Dramas"
+    },
+    {
+      "type": "movie",
+      "id": "ml_comedy",
+      "name": "Malayalam: Comedy & Satire"
+    },
+    {
+      "type": "movie",
+      "id": "ml_romance",
+      "name": "Malayalam: Soulful Romance"
+    },
+    {
+      "type": "movie",
+      "id": "ml_horror",
+      "name": "Malayalam: Horror & Occult"
+    },
+    {
+      "type": "movie",
+      "id": "ml_family",
+      "name": "Malayalam: Family & Slice-of-Life"
+    },
+    {
+      "type": "movie",
+      "id": "ml_scifi_fantasy",
+      "name": "Malayalam: Folklore, Sci-Fi & Fantasy"
+    },
+    {
+      "type": "movie",
+      "id": "ml_history_period",
+      "name": "Malayalam: Period & History"
+    },
+    {
+      "type": "movie",
+      "id": "ml_adventure",
+      "name": "Malayalam: Survival & Adventure"
+    },
+    {
+      "type": "movie",
+      "id": "ml_2020s_best",
+      "name": "Malayalam: Best of 2020s"
+    },
+    {
+      "type": "movie",
+      "id": "ml_2010s_best",
+      "name": "Malayalam: Best of 2010s"
+    },
+    {
+      "type": "movie",
+      "id": "ml_2000s_best",
+      "name": "Malayalam: 2000s Classics"
+    },
+    {
+      "type": "movie",
+      "id": "ml_80s_90s_gold",
+      "name": "Malayalam: 80s & 90s Golden Era"
+    },
+    {
+      "type": "movie",
+      "id": "ml_netflix_in",
+      "name": "Malayalam: On Netflix"
+    },
+    {
+      "type": "movie",
+      "id": "ml_prime_in",
+      "name": "Malayalam: On Prime Video"
+    },
+    {
+      "type": "movie",
+      "id": "ml_hotstar_in",
+      "name": "Malayalam: On JioHotstar"
+    },
+    {
+      "type": "movie",
+      "id": "ml_manorama_sunnxt",
+      "name": "Malayalam: On ManoramaMAX & Sun NXT"
+    },
+    {
+      "type": "movie",
+      "id": "ml_sonyliv_zee5",
+      "name": "Malayalam: On SonyLIV & ZEE5"
+    }
+  ]
+}
