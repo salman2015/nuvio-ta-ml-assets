@@ -1,0 +1,94 @@
+{
+  "id": "org.nuvio.philippines.home15",
+  "version": "1.0.0",
+  "name": "Philippines 15 Home Catalogs",
+  "description": "15 direct Philippine movie & series catalogs (2017+, excluding Vivamax & Viva Films).",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt",
+    "tmdb:"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "ph_movies_trending",
+      "name": "Philippines: Trending Movies (2024-2026)"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_latest",
+      "name": "Philippines: Latest Movie Releases"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_popular_all",
+      "name": "Philippines: Most Popular Movies (2017+)"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_top_rated",
+      "name": "Philippines: Top Rated Movies (2017+)"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_drama",
+      "name": "Philippines: Drama Movies"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_romance",
+      "name": "Philippines: Romance & Hugot"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_comedy",
+      "name": "Philippines: Comedy Movies"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_thriller_crime",
+      "name": "Philippines: Thrillers & Crime"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_horror_mystery",
+      "name": "Philippines: Horror & Mystery"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_action_adv",
+      "name": "Philippines: Action & Adventure"
+    },
+    {
+      "type": "movie",
+      "id": "ph_movies_netflix_prime",
+      "name": "Philippines: On Netflix & Prime Video"
+    },
+    {
+      "type": "series",
+      "id": "ph_series_trending",
+      "name": "Philippines: Trending Series (2017+)"
+    },
+    {
+      "type": "series",
+      "id": "ph_series_latest",
+      "name": "Philippines: Latest Series Releases"
+    },
+    {
+      "type": "series",
+      "id": "ph_series_drama",
+      "name": "Philippines: Drama & Teleserye"
+    },
+    {
+      "type": "series",
+      "id": "ph_series_crime_action",
+      "name": "Philippines: Crime, Mystery & Action TV"
+    }
+  ]
+}
